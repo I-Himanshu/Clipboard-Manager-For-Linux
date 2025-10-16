@@ -2,7 +2,8 @@
 
 A simple yet powerful clipboard manager for the Linux desktop, built with Python and GTK. This application keeps a history of items you copy, allowing you to easily find, edit, and paste them back into any application.
 
-<!-- Will Add Screenshots -->
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2d8394d7-4e00-4769-9c25-288c74b2a025" />
+
 
 ## Features
 
