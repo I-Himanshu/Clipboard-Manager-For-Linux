@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Name=Clipboard Manager
+Comment=A simple manager for your clipboard history
+Exec=bash -c "env -i PATH=/usr/local/bin:/usr/bin:/bin HOME=$HOME DISPLAY=$DISPLAY XAUTHORITY=$XAUTHORITY python3 /home/himanshu/newCode/LINUX_PRJECTS/clipboard.py"
+Icon=edit-paste
+Terminal=false
+Type=Application
+Categories=Utility;
