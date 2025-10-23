@@ -132,12 +132,12 @@ class ClipboardManagerWindow(Gtk.Window):
             button_box.pack_start(edit_button, False, True, 0)
 
             copy_button = Gtk.Button.new_from_icon_name("edit-copy-symbolic", Gtk.IconSize.BUTTON)
-            copy_button.set_tooltip_text("Copy item")
+            copy_button.set_tooltip_text("Copy Clip")
             copy_button.connect("clicked", self.on_copy_button_clicked, item_text)
             button_box.pack_start(copy_button, False, True, 0)
 
             delete_button = Gtk.Button.new_from_icon_name("edit-delete-symbolic", Gtk.IconSize.BUTTON)
-            delete_button.set_tooltip_text("Delete item")
+            delete_button.set_tooltip_text("Delete Clip")
             delete_button.connect("clicked", self.on_delete_button_clicked, item_text)
             button_box.pack_start(delete_button, False, True, 0)
 
